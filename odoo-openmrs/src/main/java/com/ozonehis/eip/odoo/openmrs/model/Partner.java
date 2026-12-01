@@ -55,6 +55,9 @@ public class Partner implements OdooResource {
     @JsonProperty("comment")
     private String partnerComment; // Stores Patient Identifier
 
+    @JsonProperty("phone")
+    private String partnerPhone; // Left null when the patient has no phone, so an Odoo-entered phone is kept
+
     @JsonProperty("odoo.customer.dob.field")
     private String partnerBirthDate;
 
